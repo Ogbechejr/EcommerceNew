@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Phone View */
+
+
+.navbar{
+    background-image: linear-gradient(to right, burlywood 0%, burlywood 50%, black 50%, rgb(63, 47, 47) 100%);
+    background-image: linear-gradient(to right, burlywood 0%, burlywood 50%, black 50%, rgb(63, 47, 47) 100%);
+    
+}
+
+.navbar2{
+    background-color: rgb(32, 31, 31);
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    padding: 45px;
+    cursor: pointer;
+}
+
+.navbar3{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+   
+}
+
+.bookappointment1{
+    background-color: burlywood;
+    color: white;
+    width: 200px;
+    padding: 10px;
+    word-wrap: break-word;
+    border: 2px;
+    cursor: pointer;
+
+}
+
+.tailordmade{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-left: 50px;
+
+}
+
+.tailordmade1{
+    justify-content: flex-start;
+    padding-right: 30px;
+
+}
+
+.weddingcollection{
+    Color: darkred;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 37px;
+   box-shadow: 100px;
+   padding-top: 60px;
+   padding-bottom: 60px;
+   cursor: pointer;
+
+}
+
+
+.images{
+    padding: 200px;
+    display: flex;
+    gap: 100px;
+    
+}
+.images > img{
+    transition: 3s;
+}
+
+.images > img:hover{
+    scale: 1.2;
+}
+
+.images2{
+    display: flex;
+    align-items: center;
+    gap: 220px;
+    padding-left: 200px;
+
+
+}
+.createOurStyle{
+    background-color: rgb(5, 5, 40);
+    color: white;
+    padding: 150px;
+    display: flex;
+    /* align-items: center; */
+    gap: 100px;
+}
+
+.createyourown{
+    font-size: 35px;
+ 
+}
+
+.atInah{
+    font-size: 20px;
+}
+
+.howdoesitwork{
+    text-align: center;
+    font-size: 35px;
+    padding: 65px;
+
+}
+
+.consult{
+    display: flex;
+    gap: 250px;
+    padding-left: 160px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.bookanappointment{
+    display: flex;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    gap: 115px;
+    padding-left: 110px;
+    padding-bottom: 70px;
+    cursor: pointer;
+}
+
+.qualityfitting{
+    display: flex;
+    gap: 80px;
+    padding-left: 100px;
+    padding-bottom: 100px;
+}
+
+.qualityfitting1{
+    width: 700px;
+    height: 400px;
+    background-color: darkgray;
+    border: 5px;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 28px;
+    padding: 100px;
+}
+
+.qualityfitting2{
+    width: 700px;
+    height: 400px;
+    background-color: darkslategray;
+    border: 5px;  
+    border-radius: 7px;
+    text-align: center;
+    font-size: 28px;
+    color: white;
+    padding: 100px;
+}
+
+.wemakesure{
+    background-color: rgb(194, 197, 117);
+    display: flex;
+    padding: 100px;
+}
+
+.wemakesure2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.weareavailable{
+   background-color:black;
+   color: white;
+   text-align: center;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   padding: 100px;
+
+}
+
+.weareimage{
+    background-image: url(./image/1.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 500px;
+}
+
+.weareavailable2{
+    font-size: 25px;
+}
+
+.makeanappointment{
+    cursor: pointer;
+}
+
+.stayintouch{
+
+    background-image: linear-gradient(to right, rgb(29, 117, 82), rgb(149, 139, 36));   
+    padding: 10px;
+}
+
+.input1{
+    padding: 3%;
+    padding-right: 200px;
+    border-radius: 7px;
+    border-color: chocolate;
+
+}
+
+.input2{
+    border-radius: 7px;
+    border-color: chocolate;
+    text-align: center;
+}
+
+.stayintouch1{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    padding: 100px;
+}
+
+.stayintouch2{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+.allrightreserved{
+    text-align: center;
+    margin: 50px;
+}
